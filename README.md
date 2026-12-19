@@ -163,15 +163,13 @@ print("Cevap:", answer)
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers)
 - [Hugging Face PEFT](https://huggingface.co/docs/peft)
   
-## Hugging Face Modeli
+## 🤗 Hugging Face Modeli
 
-İBB İSMEK LLM Uygulamaları Dersi kapsamında,
-Türkçe GPT-2 modeli LoRA yöntemiyle ince ayarlanmıştır.
+Türkçe GPT-2 modelinin LoRA yöntemiyle ince ayarlanması
+sonucunda elde edilen adaptöre aşağıdaki bağlantıdan
+ulaşabilirsiniz.
 
-Eğitilen LoRA adaptörüne ve model bilgilerine
-aşağıdaki bağlantıdan ulaşabilirsiniz.
-
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
+[🤗 Hugging Face Modelini İncele](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
 ## Katılımcılar
 
 - Buse Düşer
