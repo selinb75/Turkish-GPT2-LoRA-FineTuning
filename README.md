@@ -171,7 +171,7 @@ Türkçe GPT-2 modeli LoRA yöntemiyle ince ayarlanmıştır.
 Eğitilen LoRA adaptörüne ve model bilgilerine
 aşağıdaki bağlantıdan ulaşabilirsiniz.
 
-[Hugging Face Modeli](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
 ## Katılımcılar
 
 - Buse Düşer
