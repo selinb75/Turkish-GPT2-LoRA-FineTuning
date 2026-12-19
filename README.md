@@ -162,7 +162,16 @@ print("Cevap:", answer)
 - [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct)
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers)
 - [Hugging Face PEFT](https://huggingface.co/docs/peft)
+  
+## Hugging Face Modeli
 
+İBB İSMEK LLM Uygulamaları Dersi kapsamında,
+Türkçe GPT-2 modeli LoRA yöntemiyle ince ayarlanmıştır.
+
+Eğitilen LoRA adaptörüne ve model bilgilerine
+aşağıdaki bağlantıdan ulaşabilirsiniz.
+
+[Hugging Face Modeli](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
 ## Katılımcılar
 
 - Buse Düşer
