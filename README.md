@@ -171,7 +171,7 @@ ulaşabilirsiniz.
 
 [🤗 Hugging Face Modelini İncele](https://huggingface.co/rabbit4/ismek-llm-uygulamalari-dersi)
 ## Katılımcılar
-
+- Muhammet Öztürk 
 - Buse Düşer
 - Alperen Kaban
 - Enes Furkan Macit
